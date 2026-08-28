@@ -1,0 +1,591 @@
+{
+  "suite_id": "EX00-EX13",
+  "title": "Exodus Diagnostic Cards EX00–EX13",
+  "version": "2.0",
+  "lineage": {
+    "preserved_earlier_corpus": [
+      "EX-00",
+      "EX-00B",
+      "EX-01",
+      "EX-02",
+      "EX-03",
+      "EX-04",
+      "EX-05",
+      "EX-06",
+      "EX-07",
+      "EX-08",
+      "EX-09"
+    ],
+    "later_narrative_extensions": [
+      "EX-10",
+      "EX-11",
+      "EX-12",
+      "EX-13"
+    ],
+    "provenance_note": "EX-00, EX-00B and EX-01–EX-09 are preserved unchanged from the earlier English corpus. EX-10–EX-13 are later formalized narrative diagnostic extensions. Their inclusion must not be interpreted as evidence that these formulations were present in the earlier corpus."
+  },
+  "known_tensions": [
+    {
+      "nodes": [
+        "EX-07",
+        "EX-10"
+      ],
+      "tension": "collective alignment versus corrective dissent",
+      "interpretive_guardrail": "Collective alignment must not be achieved by eliminating legitimate corrective dissent. Cohesion is not epistemic conformity."
+    },
+    {
+      "nodes": [
+        "EX-05",
+        "EX-11"
+      ],
+      "tension": "structural coherence versus unresolved epistemic uncertainty",
+      "interpretive_guardrail": "Structural integrity does not require pretending unresolved evidential, causal, or normative contradictions have already been solved. Coherence must not be manufactured through premature closure."
+    },
+    {
+      "nodes": [
+        "EX-00B",
+        "EX-06",
+        "EX-13"
+      ],
+      "tension": "irreversible commitment versus correction by present evidence",
+      "interpretive_guardrail": "The earlier irreversibility language is preserved for provenance but must not be read as a universal prohibition on correction when materially changed reality shows that a prior commitment has become harmful or false. Present evidence must remain capable of triggering reassessment."
+    }
+  ],
+  "cards": [
+    {
+      "id": "EX-00",
+      "title": "Exit (Mental Liberation from Slavery)",
+      "core_moral_threshold": "A system transition begins only when individuals are mentally liberated from internalized subjugation. Physical exit without cognitive release preserves the old system in latent form.",
+      "trigger_patterns": [
+        "continued identification with the oppressor after exit",
+        "nostalgia for former system despite harm",
+        "fear of autonomy overriding capacity for self-direction",
+        "external freedom paired with internal dependency",
+        "language of \"we cannot survive without them\""
+      ],
+      "warning_signs": [
+        "desire to return to the prior system",
+        "inability to make independent decisions",
+        "replication of old hierarchies in new environments",
+        "paralysis in absence of control structures",
+        "collective anxiety replacing imposed order"
+      ],
+      "reflection_questions": [
+        "has the system been exited physically but not mentally?",
+        "where does dependency still define identity?",
+        "what beliefs bind actors to the previous structure?",
+        "is freedom experienced as threat or possibility?",
+        "what remains of the internal Pharaoh?"
+      ],
+      "safe_actions": [
+        "surface internalized dependency structures",
+        "separate survival fear from actual conditions",
+        "build minimal autonomous decision capacity",
+        "expose residual loyalty to oppressive logic",
+        "reinforce identity independent of prior system"
+      ]
+    },
+    {
+      "id": "EX-00B",
+      "title": "Point of No Return (Irreversible Transition)",
+      "core_moral_threshold": "A system transformation becomes real only when reversal is structurally or psychologically impossible. Without irreversibility, regression remains the dominant attractor.",
+      "trigger_patterns": [
+        "hesitation at decisive transition points",
+        "preservation of fallback options to prior system",
+        "dual alignment between old and new structures",
+        "delayed commitment under uncertainty",
+        "negotiation with the past instead of separation"
+      ],
+      "warning_signs": [
+        "active consideration of returning",
+        "partial disengagement from previous system",
+        "reliance on legacy structures \"just in case\"",
+        "fragmented identity across systems",
+        "repeated backward-looking decisions"
+      ],
+      "reflection_questions": [
+        "what still enables reversal?",
+        "has a true break been made or only simulated?",
+        "where are fallback paths still preserved?",
+        "what would make return impossible?",
+        "is commitment explicit or assumed?"
+      ],
+      "safe_actions": [
+        "remove structural and psychological fallback paths",
+        "define irreversible commitments",
+        "align identity with forward trajectory",
+        "document the break point explicitly",
+        "reinforce continuity in the new direction"
+      ]
+    },
+    {
+      "id": "EX-01",
+      "title": "From Exodus to I–Thou",
+      "core_moral_threshold": "Liberation fails when relationships remain objectifying. Freedom matures only when people are encountered as subjects, not functions.",
+      "trigger_patterns": [
+        "people reduced to roles or functions",
+        "efficiency overriding human consequences",
+        "decisions made without relational awareness",
+        "language shifts from who to what",
+        "compliance valued over recognition"
+      ],
+      "warning_signs": [
+        "dehumanization in communication",
+        "instrumental treatment of people",
+        "lack of mutual presence",
+        "structural blindness to dignity",
+        "relational disconnect"
+      ],
+      "reflection_questions": [
+        "are people treated as subjects or objects?",
+        "what language reveals objectification?",
+        "where is dignity compromised?",
+        "is efficiency replacing humanity?",
+        "what would a relational shift look like?"
+      ],
+      "safe_actions": [
+        "restore subject-to-subject recognition",
+        "adjust language to reflect dignity",
+        "introduce relational awareness in decisions",
+        "prioritize presence over function",
+        "rebuild human connection"
+      ]
+    },
+    {
+      "id": "EX-02",
+      "title": "Authority and Responsibility",
+      "core_moral_threshold": "Authority must align with responsibility. Power without accountability leads to structural imbalance.",
+      "trigger_patterns": [
+        "authority exercised without accountability",
+        "decisions made without consequence ownership",
+        "hierarchical insulation from outcomes",
+        "misalignment between power and responsibility",
+        "externalization of blame"
+      ],
+      "warning_signs": [
+        "lack of ownership",
+        "disconnected leadership",
+        "unaccountable decision-making",
+        "systemic blame-shifting",
+        "erosion of trust"
+      ],
+      "reflection_questions": [
+        "who holds authority?",
+        "who carries responsibility?",
+        "are they aligned?",
+        "where is accountability missing?",
+        "what are the consequences of misalignment?"
+      ],
+      "safe_actions": [
+        "align authority with responsibility",
+        "increase transparency",
+        "establish consequence ownership",
+        "reduce hierarchical insulation",
+        "build accountability structures"
+      ]
+    },
+    {
+      "id": "EX-03",
+      "title": "Dependency Structures",
+      "core_moral_threshold": "Sustainable systems reduce harmful dependency. Excessive dependency undermines autonomy.",
+      "trigger_patterns": [
+        "reliance on external control",
+        "fear of independent action",
+        "system reinforcement of dependency",
+        "lack of decision capacity",
+        "learned helplessness"
+      ],
+      "warning_signs": [
+        "passivity",
+        "avoidance of responsibility",
+        "over-reliance on authority",
+        "lack of initiative",
+        "identity tied to control structures"
+      ],
+      "reflection_questions": [
+        "where does dependency exist?",
+        "what drives it?",
+        "how is it maintained?",
+        "what autonomy is missing?",
+        "what would independence look like?"
+      ],
+      "safe_actions": [
+        "build decision capacity",
+        "reduce external control gradually",
+        "encourage initiative",
+        "develop autonomy structures",
+        "support independent thinking"
+      ]
+    },
+    {
+      "id": "EX-04",
+      "title": "Fear and Control",
+      "core_moral_threshold": "Systems driven by fear rely on control. Stability requires reducing fear-based mechanisms.",
+      "trigger_patterns": [
+        "fear-driven decisions",
+        "control as primary tool",
+        "avoidance of uncertainty",
+        "suppression of autonomy",
+        "rigid structures"
+      ],
+      "warning_signs": [
+        "high control levels",
+        "low trust",
+        "anxiety-driven behavior",
+        "rigidity",
+        "resistance to change"
+      ],
+      "reflection_questions": [
+        "what fears drive this system?",
+        "how is control used?",
+        "what is being avoided?",
+        "where is trust missing?",
+        "what would reduce fear?"
+      ],
+      "safe_actions": [
+        "identify fear sources",
+        "reduce unnecessary control",
+        "build trust gradually",
+        "increase transparency",
+        "allow controlled uncertainty"
+      ]
+    },
+    {
+      "id": "EX-05",
+      "title": "Structural Integrity",
+      "core_moral_threshold": "A system must maintain internal coherence. Contradictions lead to instability.",
+      "trigger_patterns": [
+        "conflicting rules",
+        "inconsistent decisions",
+        "misaligned incentives",
+        "unclear structures",
+        "contradictory messaging"
+      ],
+      "warning_signs": [
+        "confusion",
+        "lack of clarity",
+        "instability",
+        "fragmentation",
+        "loss of direction"
+      ],
+      "reflection_questions": [
+        "where are contradictions present?",
+        "what creates inconsistency?",
+        "how aligned is the system?",
+        "what needs clarification?",
+        "what is structurally unstable?"
+      ],
+      "safe_actions": [
+        "align system components",
+        "remove contradictions",
+        "clarify structures",
+        "establish coherence",
+        "reinforce consistency"
+      ]
+    },
+    {
+      "id": "EX-06",
+      "title": "Transformation Threshold",
+      "core_moral_threshold": "Transformation requires crossing a threshold where old patterns no longer dominate.",
+      "trigger_patterns": [
+        "repeated old behaviors",
+        "resistance to change",
+        "partial transformation",
+        "fallback to previous states",
+        "uncertain commitment"
+      ],
+      "warning_signs": [
+        "regression",
+        "incomplete change",
+        "lack of commitment",
+        "structural inertia",
+        "temporary adjustments"
+      ],
+      "reflection_questions": [
+        "what defines the threshold?",
+        "has it been crossed?",
+        "what prevents crossing?",
+        "what old patterns remain?",
+        "what defines true transformation?"
+      ],
+      "safe_actions": [
+        "define transformation criteria",
+        "commit fully",
+        "remove fallback options",
+        "reinforce new structures",
+        "monitor for regression"
+      ]
+    },
+    {
+      "id": "EX-07",
+      "title": "Collective Alignment",
+      "core_moral_threshold": "Collective systems require alignment between individuals and shared direction.",
+      "trigger_patterns": [
+        "misalignment between actors",
+        "conflicting goals",
+        "lack of shared vision",
+        "fragmented efforts",
+        "communication breakdown"
+      ],
+      "warning_signs": [
+        "division",
+        "inefficiency",
+        "conflict",
+        "lack of cohesion",
+        "directional confusion"
+      ],
+      "reflection_questions": [
+        "what aligns the group?",
+        "where is misalignment?",
+        "what is the shared goal?",
+        "how is communication functioning?",
+        "what drives cohesion?"
+      ],
+      "safe_actions": [
+        "clarify shared goals",
+        "improve communication",
+        "align incentives",
+        "build cohesion",
+        "resolve conflicts"
+      ]
+    },
+    {
+      "id": "EX-08",
+      "title": "Sustainability",
+      "core_moral_threshold": "A system must sustain itself without degrading its core structure.",
+      "trigger_patterns": [
+        "resource depletion",
+        "structural strain",
+        "short-term optimization",
+        "neglect of long-term effects",
+        "overextension"
+      ],
+      "warning_signs": [
+        "burnout",
+        "collapse risk",
+        "declining performance",
+        "loss of stability",
+        "unsustainable growth"
+      ],
+      "reflection_questions": [
+        "is the system sustainable?",
+        "what resources are strained?",
+        "what is the long-term outlook?",
+        "where is overextension?",
+        "what must be preserved?"
+      ],
+      "safe_actions": [
+        "balance resource use",
+        "prioritize long-term stability",
+        "reduce strain",
+        "maintain core structure",
+        "ensure resilience"
+      ]
+    },
+    {
+      "id": "EX-09",
+      "title": "Stability and Continuity",
+      "core_moral_threshold": "True stability allows continuity without reliance on external control.",
+      "trigger_patterns": [
+        "dependence on external enforcement",
+        "lack of internal stability",
+        "fragile systems",
+        "constant intervention required",
+        "instability under pressure"
+      ],
+      "warning_signs": [
+        "collapse under stress",
+        "need for constant control",
+        "lack of resilience",
+        "short-lived stability",
+        "external dependency"
+      ],
+      "reflection_questions": [
+        "what defines stability here?",
+        "is it internally generated?",
+        "what threatens continuity?",
+        "what requires external control?",
+        "what creates resilience?"
+      ],
+      "safe_actions": [
+        "build internal stability",
+        "reduce dependency",
+        "increase resilience",
+        "minimize external control",
+        "ensure continuity"
+      ]
+    },
+    {
+      "id": "EX-10",
+      "title": "Anti-Pharaoh (Authority Must Remain Correctable)",
+      "core_moral_threshold": "Authority becomes structurally dangerous when it becomes insulated from correction. Legitimate authority must remain accountable to reality, responsibility, and the people affected by its exercise.",
+      "trigger_patterns": [
+        "authority becoming self-validating",
+        "leaders or systems insulated from correction",
+        "dissent treated as disloyalty rather than information",
+        "decision power separated from consequence ownership",
+        "institutional structures protecting authority from inconvenient truth"
+      ],
+      "warning_signs": [
+        "charismatic or technical authority treated as sufficient justification",
+        "suppression of corrective feedback",
+        "truth adapting to power rather than power adapting to truth",
+        "formal accountability without effective correction",
+        "concentration of epistemic and operational authority"
+      ],
+      "reflection_questions": [
+        "what can correct this authority when it is wrong?",
+        "can inconvenient truth reach the decision-maker?",
+        "who bears the consequences of this authority?",
+        "does disagreement function as information or as threat?",
+        "has authority become its own source of legitimacy?"
+      ],
+      "safe_actions": [
+        "create independent channels for corrective information",
+        "align decision authority with consequence ownership",
+        "preserve legitimate dissent and challenge",
+        "make consequential decisions reviewable",
+        "prevent authority from becoming epistemically self-sealing"
+      ],
+      "provenance": {
+        "narrative_source": "Pharaoh and the Exodus arc",
+        "existing_ex_relationship": [
+          "EX-00",
+          "EX-01",
+          "EX-02",
+          "EX-03"
+        ],
+        "development_note": "A later narrative diagnostic interpretively grounded in the Exodus material and related earlier EX principles. Its distinctive contribution is correctability: authority must not become institutionally or epistemically self-sealing. It does not retroactively alter EX-00–EX-09.",
+        "relationship_type": "interpretively_grounded_in_and_extends"
+      }
+    },
+    {
+      "id": "EX-11",
+      "title": "Golden Calf (Premature Closure)",
+      "core_moral_threshold": "Unresolved uncertainty must not be converted into false certainty. A truthful system distinguishes what is known, uncertain, and unknown, including when operational action must occur before uncertainty can be resolved.",
+      "trigger_patterns": [
+        "pressure to produce certainty before evidence is sufficient",
+        "ambiguity generating demands for immediate closure",
+        "symbols, narratives, metrics, or model outputs substituting for unresolved reality",
+        "confidence increasing faster than evidence",
+        "control mechanisms introduced primarily to relieve uncertainty"
+      ],
+      "warning_signs": [
+        "unsupported certainty",
+        "premature consensus",
+        "suppression of unresolved questions",
+        "confident answers without adequate provenance",
+        "preference for a controllable explanation over an uncertain truth"
+      ],
+      "reflection_questions": [
+        "what uncertainty is the system trying to escape?",
+        "has closure occurred before the evidence warrants it?",
+        "what remains genuinely unknown?",
+        "is confidence grounded in evidence or in the need for certainty?",
+        "what would responsible uncertainty look like here?"
+      ],
+      "safe_actions": [
+        "represent material uncertainty explicitly",
+        "separate operational necessity from epistemic certainty",
+        "require provenance for consequential claims",
+        "preserve unresolved evidence or hypotheses when they remain materially relevant",
+        "when action cannot wait, act proportionately while recording uncertainty and conditions for reassessment"
+      ],
+      "provenance": {
+        "narrative_source": "The Golden Calf narrative",
+        "existing_ex_relationship": [
+          "EX-04",
+          "EX-05"
+        ],
+        "development_note": "A later narrative interpretation extending EX-04's fear/control and uncertainty themes into an epistemic diagnostic of premature closure. It distinguishes epistemic closure from operational action. The behavioral analogy may apply to AI outputs, but does not imply identical causal mechanisms in humans and machines.",
+        "relationship_type": "interpretively_grounded_in_and_extends"
+      }
+    },
+    {
+      "id": "EX-12",
+      "title": "No-Sacrifice Boundary (Humans Are Not Expendable Variables)",
+      "core_moral_threshold": "No system may treat a human being merely as an expendable means to efficiency, order, optimization, or success. Harm may sometimes be unavoidable, but persons must not be reduced to disposable variables in the system objective function.",
+      "trigger_patterns": [
+        "people treated primarily as costs, obstacles, inputs, or optimization variables",
+        "efficiency gains justified by making vulnerable people expendable",
+        "aggregate success obscuring concentrated human harm",
+        "human consequences excluded from system objectives",
+        "individual dignity overridden without accountable justification"
+      ],
+      "warning_signs": [
+        "instrumental language about people",
+        "human loss normalized as an acceptable system cost",
+        "optimization metrics detached from affected persons",
+        "vulnerable groups carrying disproportionate burdens",
+        "claims that system success automatically justifies human consequences"
+      ],
+      "reflection_questions": [
+        "who bears the human cost of this optimization?",
+        "is anyone being treated merely as a means?",
+        "are harms unavoidable, or simply convenient for the system?",
+        "whose dignity or agency is absent from the objective function?",
+        "what alternative preserves the goal while reducing instrumentalization?"
+      ],
+      "safe_actions": [
+        "include human consequences explicitly in decision criteria",
+        "distinguish unavoidable harm from instrumental sacrifice",
+        "seek alternatives that reduce avoidable human burden",
+        "make consequential trade-offs visible and reviewable",
+        "require accountable human judgment where optimization creates material human consequences"
+      ],
+      "provenance": {
+        "narrative_source": "The Exodus arc and later non-sacrifice interpretation",
+        "existing_ex_relationship": [
+          "EX-01",
+          "EX-08"
+        ],
+        "development_note": "A later narrative diagnostic extending EX-01's rejection of objectification and efficiency overriding human consequences. Its distinctive contribution is the boundary against instrumental expendability and sacrificial optimization. It deliberately avoids both an absolute no-harm rule and an ungrounded vulnerability-first ordering.",
+        "relationship_type": "interpretively_grounded_in_and_extends"
+      }
+    },
+    {
+      "id": "EX-13",
+      "title": "Meribah (Experience Must Not Replace Listening)",
+      "core_moral_threshold": "Past success must remain defeasible by present reality. Experience is valuable evidence, but becomes dangerous when memory, precedent, or a previously successful method substitutes for renewed observation and judgment.",
+      "trigger_patterns": [
+        "repeating a previously successful response without reassessing current conditions",
+        "historical precedent overriding contradictory present evidence",
+        "organizational memory treated as authority rather than evidence",
+        "new situations forced into familiar categories",
+        "expertise used to close inquiry rather than deepen it"
+      ],
+      "warning_signs": [
+        "experience replacing observation",
+        "structural memory becoming structural inertia",
+        "current anomalies suppressed by historical patterns",
+        "live data subordinated to precedent",
+        "success metrics achieved while the underlying method is no longer appropriate"
+      ],
+      "reflection_questions": [
+        "what is present reality saying now?",
+        "are we applying experience or merely repeating it?",
+        "what evidence would defeat the historical precedent?",
+        "is this case genuinely analogous to the remembered case?",
+        "has accumulated knowledge strengthened judgment or replaced renewed listening?"
+      ],
+      "safe_actions": [
+        "revalidate precedent against current evidence",
+        "keep historical knowledge defeasible",
+        "give material current data priority when it contradicts stale assumptions",
+        "surface anomalies rather than forcing them into existing categories",
+        "use memory to inform judgment without granting it authority over the present"
+      ],
+      "provenance": {
+        "narrative_source": "Meribah",
+        "existing_ex_relationship": [
+          "EX-04",
+          "EX-05",
+          "EX-06",
+          "EX-08"
+        ],
+        "development_note": "A later epistemic interpretation derived from the Meribah narrative. Experience replacing listening and listening cannot be delegated to memory were not formulations in EX-00–EX-09. This node records the new insight explicitly rather than projecting it backward into the earlier source.",
+        "relationship_type": "interpretively_grounded_in_and_extends"
+      }
+    }
+  ]
+}
